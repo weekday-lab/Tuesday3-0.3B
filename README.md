@@ -2,7 +2,7 @@
 
 **评测日期**：2026-12-17
 **对比对象**：
-- **Tuesday3-0.3B** = V9r 最新 SFT（2026-12-17 完成）
+- **Tuesday3-0.3B** = V9r 最新 SFT（2026-12-17 完成，[modelscope在线体验](https://modelscope.cn/studios/Weekday-Lab/Tuesday3-0.3B)）
 - **V8.5 DPO v3**（`sft_v85_dpo3`，[V8 系列历史最佳](https://github.com/weekday-lab/Tuesday2-0.12B)）
 **口径**：全套 = 五口径对话评测（200题）+ C-Eval/CMMLU（3-shot，全量）+ MGSM-zh（250题修正口径）
 
