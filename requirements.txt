@@ -1,0 +1,5 @@
+transformers>=4.40
+tokenizers
+safetensors
+huggingface-hub
+gradio>=4.0
